@@ -11,7 +11,9 @@ const sprueche = [
   "Aufstehen ist die halbe Miete.",
   "Heute ist der Tag.",
   "Der Frosch bringt Regen, Zwei Frösche segen",
-"Rote Tomaten schmecken besser als Rote Zitronen"
+"Rote Tomaten schmecken besser als Rote Zitronen",
+"Der frühe Vogel fängt den Wurm."
+
 ]
 const spruch = sprueche[Math.floor(Math.random() * sprueche.length)]
 
